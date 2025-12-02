@@ -48,9 +48,6 @@ app.*.map.json
 **/*firebase*service*account*.json
 **/*google-services.json
 **/*GoogleService-Info.plist
-.env
-.env.local
-.env.production
 config/keys.dart
 lib/config/api_keys.dart
 
@@ -68,3 +65,5 @@ lib/config/api_keys.dart
 application-local.properties
 application-dev.properties
 application-prod.properties
+config.bat
+node_modules
